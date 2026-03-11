@@ -31,7 +31,7 @@ This project is designed for beginners to learn how to create their own portfoli
 ## Technologies Used
 
 - **HTML5** – Structure of the portfolio  
-- **CSS3** – Styling, Flexbox, Grid, animations, and custom scrollbar  
+- **CSS3** – Styling and custom scrollbar  
 - **JavaScript** – Smooth scrolling, active nav highlighting  
 - **Google Fonts** – Professional fonts like *Inter* for readability  
 
@@ -66,5 +66,6 @@ This project is designed for beginners to learn how to create their own portfoli
  ┣ 📜index.html
  ┗ 📜README.md
 ```
+
 
 ---
