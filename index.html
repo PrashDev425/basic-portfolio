@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Franklin Johnson | Portfolio</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="css/testimonials.css">
+    <link rel="stylesheet" href="css/timeline.css">
+    <link rel="stylesheet" href="css/contact-form.css">
+    <link rel="stylesheet" href="css/scrollbar.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#overview" class="nav-link">Overview</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    
+    <!-- Hero Section -->
+    <header id="home">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Franklin Johnson</h1>
+                <p>Full Stack Developer | React, Node.js, .NET Core, SQL</p>
+            </div>
+            <div class="hero-image">
+                <img src="photo/profile.webp" alt="Alex Johnson">
+            </div>
+        </div>
+    </header>
+
+    <!-- Overview Section -->
+    <section id="overview">
+        <h2>Professional Overview</h2>
+        <p>
+            Full Stack Developer with expertise in React, Node.js, .NET Core, and SQL databases.
+            Skilled in building scalable applications, RESTful APIs, and optimizing performance.
+            Passionate about improving system efficiency, collaborating in agile teams, and delivering impactful
+            solutions.
+        </p>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="experience">
+        <h2>Work Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>Software Engineer | TechNova Solutions | Jan 2025 – Present</h4>
+                <ul>
+                    <li>Designed and implemented microservices architecture using .NET Core and Node.js.</li>
+                    <li>Optimized database queries for SQL Server, improving application performance by 40%.</li>
+                    <li>Integrated JWT-based authentication and role-based access control.</li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <h4>Front-End Developer | BrightWave Labs | Jun 2023 – Dec 2024</h4>
+                <ul>
+                    <li>Developed responsive user interfaces with React and Bootstrap 5.</li>
+                    <li>Implemented real-time data dashboards using WebSockets and Chart.js.</li>
+                    <li>Collaborated with backend team to design RESTful APIs and improve API response time by 25%.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Project Experience</h2>
+        <div class="projects">
+            <div class="project">
+                <h3>TaskMaster Pro</h3>
+                <p>Task management web app with team collaboration and reporting features.</p>
+                <p><strong>Tech:</strong> React, Node.js, Express, MongoDB</p>
+            </div>
+            <div class="project">
+                <h3>SmartHealth Tracker</h3>
+                <p>Health monitoring platform integrating wearable devices and dashboards.</p>
+                <p><strong>Tech:</strong> .NET Core MVC, EF Core, SQL Server, Bootstrap 5</p>
+            </div>
+            <div class="project">
+                <h3>EduPortal CMS</h3>
+                <p>Content management system for online courses and student tracking.</p>
+                <p><strong>Tech:</strong> ASP.NET Core MVC, EF Core, MySQL</p>
+                <p><a href="#" target="_blank">Live Demo</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills">
+            <div class="skill">React (Hooks, State, Lifecycle)</div>
+            <div class="skill">HTML, CSS, JavaScript (ES6+)</div>
+            <div class="skill">Node.js, Express.js, C#, ASP.NET Core</div>
+            <div class="skill">EF Core, MongoDB, MySQL</div>
+            <div class="skill">JWT Auth, Identity Framework</div>
+            <div class="skill">Bootstrap 5, Razor</div>
+            <div class="skill">Git, GitHub, GitLab</div>
+            <div class="skill">Agile (Scrum & Kanban)</div>
+            <div class="skill">Docker, Microservices</div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>Bachelor of Science in Computer Science | Riverdale University | 2020 - 2024</h4>
+            </div>
+            <div class="timeline-item">
+                <h4>High School Diploma | Central City High School | 2016 - 2020</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <form class="contact-form" action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 Franklin Johnson
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
